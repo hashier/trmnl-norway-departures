@@ -22,6 +22,11 @@
     padding-top: 4px;
   }
 
+  /* The framework's 7px between wrapped rows of times looks like a new entry */
+  .trmnl .item .flex--wrap {
+    row-gap: 1px;
+  }
+
   /* A line gets one number box, in its first row and again if the line continues in the next
      column; the script below stretches it over the line's other rows. One box per row instead
      showed a seam at every join on TRMNL, because the 1-bit dot pattern restarts in each box */
@@ -123,7 +128,8 @@
 
 
 <div class="layout">
-  <div class="columns" data-overflow-max-cols="{{column_count}}" data-overflow-counter="true">
+  {% comment %} With three columns the framework picks a gap like 10.5px, so the middle column starts on a half pixel and its text renders bold on 1-bit screens. A gap class with a fixed value turns that off. Two columns must keep the framework's gap: a fixed one puts the second column on a half pixel. {% endcomment %}
+  <div class="columns{% if column_count == 3 %} gap--[10px]{% endif %}" data-overflow-max-cols="{{column_count}}" data-overflow-counter="true">
     <div class="column">
       {% for departure in departures  %}
       {% for item in departure[1] %}

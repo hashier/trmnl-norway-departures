@@ -29,3 +29,5 @@ Plans, bugs and features for the plugin.
 
 - The README still links to `usetrmnl.com`, which redirects to `trmnl.com`.
 - Check the Cloud Function runtime version.
+- Drop `gap--[10px]` on `.columns` in `shared.liquid` once the framework picks whole-pixel
+  gaps itself. 3.4.7 only makes the column widths whole (`findClosestIntegerColumnGap()`).
