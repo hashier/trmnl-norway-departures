@@ -24,9 +24,6 @@ Plans, bugs and features for the plugin.
   of a board in 5 to 7 s, with the data in `variables` of `.trmnlp.yml` and
   `framework_version: 2.3.7` in `settings.yml`. `trmnlp` also polls the live URL and merges
   the answer with `variables`, so blank `polling_url` in the test copy.
-- Upgrade the framework from 2.3.7 to 3.x. The upgrade guide says v3 is backward
-  compatible, but dithering changed and `.trmnl .column` is custom CSS on framework
-  classes. Test on a private copy first, because saves on the recipe reach all installs.
 
 ## Cleanup
 
