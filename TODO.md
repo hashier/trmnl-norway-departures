@@ -9,9 +9,6 @@ Plans, bugs and features for the plugin.
   also the only place that shows "Unknown station ...". Show a message in the board itself.
 - The title bar is cut off on half vertical and quadrant: "Last updated" and most of the
   title are gone (rendered).
-- Text in the middle column can render bold when there are three columns (seen in the
-  Firefox `trmnlp` uses, not checked on TRMNL's own renderer). Rounding the column width
-  did not help.
 
 ## Plans
 
