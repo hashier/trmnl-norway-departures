@@ -9,6 +9,9 @@ env:
   STOP_ID: NSR:StopPlace:6488
   ENDPOINT: https://europe-north1-trmnl-451212.cloudfunctions.net/function-1
 
+# Only calls the endpoint and Telegram with curl, needs no repo access.
+permissions: {}
+
 jobs:
   health-check:
     runs-on: ubuntu-latest
